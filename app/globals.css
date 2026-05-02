@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #534ab7;
+  --success: #1d9e75;
+}
+
+body {
+  @apply bg-white text-neutral-900 antialiased;
+  letter-spacing: 0.01em;
+}
